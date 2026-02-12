@@ -7,7 +7,34 @@
     <link rel="stylesheet" href="css/main.css">
     <link rel="icon" href="img/flowers.png" type="image/x-icon">
     <title>flowers</title>
+    <style>
+      .valentine-text {
+        position: fixed;
+        top: 20px;
+        width: 100%;
+        text-align: center;
+        font-size: 2rem;
+        font-weight: bold;
+        color: #ff4d6d;
+        text-shadow: 0 0 10px rgba(255, 77, 109, 0.8);
+        z-index: 9999;
+        font-family: 'Poppins', sans-serif;
+        animation: glow 2s infinite;
+      }
+
+      @keyframes glow {
+        0% { text-shadow: 0 0 5px #ff4d6d; }
+        50% { text-shadow: 0 0 20px #ffb3c1; }
+        100% { text-shadow: 0 0 5px #ff4d6d; }
+      }
+    </style>
 </head>
+<body class="container">
+
+  <!-- ❤️ Valentine Message -->
+  <div class="valentine-text">
+  Happy Valentines Day Uziah 😘
+</div>
 <body class="container">
   <!-- Pembuat code: https://codepen.io/mdusmanansari/pen/BamepLe -->
     <div class="night"></div>
